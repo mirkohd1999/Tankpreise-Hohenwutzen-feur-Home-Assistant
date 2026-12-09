@@ -5,5 +5,7 @@
     "DE",
     "PL"
   ],
-  "homeassistant": "2025.12.0"
+  "homeassistant": "2025.12.0",
+  "zip_release": true,
+  "filename": "hohenwutzen_fuel.zip"
 }
